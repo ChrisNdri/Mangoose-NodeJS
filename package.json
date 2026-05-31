@@ -1,0 +1,13 @@
+{
+  "name": "mongoose-exercise",
+  "version": "1.0.0",
+  "description": "Exercice Mongoose - CRUD et requêtes chaînées",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "mongoose": "^7.0.0"
+  }
+}
